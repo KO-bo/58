@@ -1,0 +1,152 @@
+<html>
+ <head></head>
+ <body>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>官网</title>
+  <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        /* 渐变背景 */
+        body {
+            background: linear-gradient(135deg, #64b1ff, #a8e6ff);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            padding: 20px 0;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 500px; /* 限制最大宽度，像手机页 */
+            padding: 0 15px;
+        }
+
+        /* 顶部标题 */
+        .header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            color: #fff;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            margin-bottom: 10px;
+        }
+
+        /* 公告栏 */
+        .announcement {
+            background: rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(8px);
+            border-radius: 25px;
+            padding: 10px 20px;
+            text-align: center;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255,255,255,0.4);
+            color: #333;
+            font-weight: 500;
+        }
+
+        /* 头像 */
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: #fff;
+            margin: 0 auto 25px;
+            overflow: hidden;
+            border: 4px solid rgba(255,255,255,0.6);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+        }
+
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* 按钮组 */
+        .button-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        /* 通用按钮样式 */
+        .btn {
+            display: flex;
+            align-items: center;
+            padding: 18px 20px;
+            border-radius: 25px;
+            color: #fff;
+            font-size: 18px;
+            font-weight: 600;
+            text-decoration: none; /* 去除下划线 */
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+            border: 1px solid rgba(255,255,255,0.3);
+            backdrop-filter: blur(5px);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: linear-gradient(rgba(255,255,255,0.2), transparent);
+            pointer-events: none;
+        }
+
+        .btn i {
+            font-size: 22px;
+            margin-right: 15px;
+        }
+
+        /* 自定义每个按钮颜色 */
+        .btn-1 { background: linear-gradient(90deg, #64d1ff, #5a8aff); }
+        .btn-2 { background: linear-gradient(90deg, #ff9aa2, #ff7a91); }
+        .btn-3 { background: linear-gradient(90deg, #ff7a7a, #ff5757); }
+        .btn-4 { background: linear-gradient(90deg, #b19cd9, #9b7ade); }
+        .btn-5 { background: linear-gradient(90deg, #8cf0b0, #57e5a0); }
+
+        /* 底部链接 */
+        .footer-link {
+            text-align: center;
+            color: #fff;
+            font-size: 16px;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+        }
+
+        .footer-link a {
+            color: #fff;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+    </style> <!-- 图标库 -->
+  <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <div class="container"><!-- 头部 -->
+   <div class="header">
+    <h1>官网</h1>
+   </div> <!-- 公告 -->
+   <div class="announcement">
+    🔥目前只在TG售后🔥
+   </div> <!-- 头像 - 已替换成你的图片 -->
+   <div class="avatar"><img src="https://pics.freeimg.cn/images/2025/12/24/6529e9a86cd9a64e32a8b4a89a8a8a89.png" alt="头像">
+   </div> <!-- 按钮区 - 全部改为可点击的a标签 -->
+   <div class="button-group"><!-- 1. 卡网链接 --> <a href="https://www.hmyfaka.com/shop/ZYH2E51J" target="_blank" class="btn btn-1"> <i class="fa-solid fa-cart-shopping"></i> 谷思雨数据号官方卡网[长期稳定] </a> <!-- 2. TG客服 (Telegram协议，点击可直接打开聊天) --> <a href="https://t.me/jtmsjh" target="_blank" class="btn btn-2"> <i class="fa-brands fa-telegram"></i> 暂 无售后 </a> <!-- 3. TG频道 --> <a href="https://t.me/zcjtm" target="_blank" class="btn btn-3"> <i class="fa-solid fa-bell"></i> 暂无设置频道 </a> <!-- 4. QQ群 (QQ协议，点击可直接加群) --> <a href="https://Baidu.com" target="_blank" class="btn btn-4"> <i class="fa-brands fa-qq"></i> QQ群: 暂时没有 </a> <!-- 5. 下载链接 --> <a href="https://你的下载地址.com" target="_blank" class="btn btn-5"> <i class="fa-solid fa-download"></i> 谷思雨wrodHY6666 </a>
+   </div> <!-- 1. 卡网链接 --> <a href="https://shop.3dfk.com/shop/9LPSPAL7" target="_blank" class="btn btn-1"> <i class="fa-solid fa-cart-shopping"></i> 谷思雨数据号官方备用卡网[长期稳定] </a> <!-- 底部 -->
+   <div class="footer-link">
+    永久地址: <a href="SA12312.top" target="_blank">SA12312.top</a> (收藏不迷路)
+   </div>
+  </div>
+ </body>
+</html>
